@@ -1,0 +1,22 @@
+anyio==4.12.0
+argon2-cffi==25.1.0
+argon2-cffi-bindings==25.1.0
+arrow==1.4.0
+asttokens==3.0.1
+async-lru==2.0.5
+attrs==25.4.0
+babel==2.17.0
+beautifulsoup4==4.14.3
+bleach==6.3.0
+certifi==2025.11.12
+cffi==2.0.0
+charset-normalizer==3.4.4
+comm==0.2.3
+Ce fichier est un duplicata de `requirements.txt` et est laissé ici volontairement.
+Veuillez utiliser `requirements.txt` pour installer les dépendances :
+
+```
+python -m pip install -r requirements.txt
+```
+
+Supprimez ce fichier si vous voulez éviter toute confusion.
